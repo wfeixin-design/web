@@ -1,11 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>阿滿紅豆冰 - 鹿港老街傳統手工冰品</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+
+  <!-- 導覽列 -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">阿滿紅豆冰 <span>創立於 2007 年</span></div>
+      <button class="menu-toggle" id="menuToggle" aria-label="切換選單">☰</button>
+      <nav id="navMenu">
+        <ul>
+          <li><a href="#about" class="nav-link">品牌故事</a></li>
+          <li><a href="#features" class="nav-link">特色堅持</a></li>
+          <li><a href="#gallery" class="nav-link">老街寫真</a></li>
+          <li><a href="#menu" class="nav-link">線上試算點餐</a></li>
+          <li><a href="#info" class="nav-link">店家資訊</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主視覺區 (Hero) -->
+  <section class="hero">
+    <span class="badge">鹿港老街傳統冰品</span>
+    <h1>阿滿紅豆冰</h1>
+    <p>堅持手工製作的純粹滋味，每一口都是老街最溫暖的回憶。</p>
+  </section>
+
+  <!-- 主體內容 -->
+  <div class="container">
+
+    <!-- 品牌故事 -->
+    <section id="about" style="margin-bottom: 3.5rem;">
+      <h2 class="section-title">品牌故事</h2>
+      <div class="card" style="max-width: 850px; margin: 0 auto; display: flex; flex-wrap: wrap;">
+        <img src="images/lukang_street.png" alt="鹿港老街風貌" style="width: 100%; max-height: 260px; object-fit: cover;">
+        <div class="card-content" style="text-align: left;">
+          <p>「阿滿紅豆冰」創立於 <strong>2007 年</strong>。創立初衷源自於老闆自己非常喜歡吃冰！憑著這份熱情與對冰品品質的堅持，我們在鹿港老街落腳，希望將手工熬煮的純粹美味分享給每一位造訪的學生與顧客。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 特色與堅持 -->
+    <section id="features" style="margin-bottom: 3.5rem;">
+      <h2 class="section-title">特色與堅持</h2>
+      <div class="features-grid">
+        <div class="card">
+          <img src="images/redbean_ice.png" alt="手工熬煮紅豆" class="card-img">
+          <div class="card-content">
+            <h3>堅持手工製作</h3>
+            <p>嚴選食材並用心手工熬煮，呈現古早味冰品最綿密香純的口感。</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/lukang_street.png" alt="鹿港老街傳統風情" class="card-img">
+          <div class="card-content">
+            <h3>傳統店家氛圍</h3>
+            <p>座落於彰化縣鹿港老街，維持樸實親切的傳統老店風貌。</p>
+          </div>
+        </div>
+
+        <div class="card interactive" id="dogCard">
+          <img src="images/shop_dog.png" alt="店狗汪汪" class="card-img">
+          <div class="card-content">
+            <h3>溫馨店狗相伴 <span style="font-size:0.8rem; color:var(--secondary-color);">(點照片互動)</span></h3>
+            <p>店內有可愛的小狗熱情招呼，陪伴大家享受放鬆溫馨的吃冰時光。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 老街冰店寫真相片牆 -->
+    <section id="gallery" style="margin-bottom: 3.5rem;">
+      <h2 class="section-title">老街寫真與美味相片</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/redbean_ice.png" alt="招牌紅豆剉冰">
+          <div class="gallery-caption">招牌古早味紅豆冰</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/hero_bg.png" alt="傳統店面風貌">
+          <div class="gallery-caption">鹿港老街古樸店面</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/lukang_street.png" alt="鹿港老街風情">
+          <div class="gallery-caption">彰化鹿港老街風情</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/shop_dog.png" alt="親切可愛店狗">
+          <div class="gallery-caption">親切可愛店狗陪伴</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 招牌菜單與點餐試算器 -->
+    <section id="menu" style="margin-bottom: 3.5rem;">
+      <h2 class="section-title">招牌冰品與線上試算</h2>
+      <div class="order-box">
+        <img src="images/redbean_ice.png" alt="招牌手工紅豆冰寫真" class="order-banner-img">
+        <div class="order-body">
+          <div class="order-header">
+            <div>
+              <h3 style="color: var(--primary-color); font-size: 1.3rem;">招牌手工紅豆冰</h3>
+              <p style="color: #666; font-size: 0.85rem; margin-top: 2px;">手工熬煮綿密紅豆 × 古早味清涼剉冰</p>
+            </div>
+            <div class="price-tag">NT$ <span id="basePrice">40</span></div>
+          </div>
+
+          <div class="control-group">
+            <span>購買數量：</span>
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <button class="qty-btn" id="minusBtn">-</button>
+              <span class="qty-number" id="qtyText">1</span>
+              <button class="qty-btn" id="plusBtn">+</button>
+            </div>
+          </div>
+
+          <div class="topping-options">
+            <p style="font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">自由加購豐富配料：</p>
+            <label><input type="checkbox" class="topping-cb" value="5"> 香濃煉乳 (+NT$ 5)</label>
+            <label><input type="checkbox" class="topping-cb" value="10"> Q彈芋圓 (+NT$ 10)</label>
+            <label><input type="checkbox" class="topping-cb" value="10"> 手工仙草 (+NT$ 10)</label>
+          </div>
+
+          <div class="total-row">
+            <span>預計總金額：</span>
+            <span style="color: var(--primary-color);">NT$ <span id="totalPrice">40</span></span>
+          </div>
+
+          <button class="submit-btn" id="orderBtn">模擬送出預訂</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 店家資訊 -->
+    <section id="info">
+      <h2 class="section-title">店家資訊</h2>
+      <div class="info-section">
+        <div class="info-grid">
+          <div class="info-item">
+            <h4>📍 店家地址</h4>
+            <p>彰化縣鹿港老街</p>
+          </div>
+          <div class="info-item">
+            <h4>👥 主要客群</h4>
+            <p>學生族群、遊客與在地冰友</p>
+          </div>
+          <div class="info-item">
+            <h4>🐾 店內規範</h4>
+            <p>傳統溫馨店家，內有可愛店狗相伴</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <button id="backToTop" title="回到頂部">▲</button>
+
+  <footer>
+    <p>&copy; 阿滿紅豆冰 | 鹿港老街傳統手工冰品</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
